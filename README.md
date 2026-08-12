@@ -1,4 +1,4 @@
-# uas_mlprak
+# Student succes prediction with dataset
 
 A new Flutter project.
 
